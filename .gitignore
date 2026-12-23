@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.spec
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.snapsort_history.json
